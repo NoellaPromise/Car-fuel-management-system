@@ -1,0 +1,13 @@
+com\carmanagement\controller\CarController.class
+com\carmanagement\BackendApplication.class
+com\carmanagement\config\ServletConfig.class
+com\carmanagement\model\FuelEntry.class
+com\carmanagement\exception\CarNotFoundException.class
+com\carmanagement\dto\CarRequest.class
+com\carmanagement\dto\ErrorResponse.class
+com\carmanagement\servlet\FuelStatsServlet.class
+com\carmanagement\dto\FuelRequest.class
+com\carmanagement\model\Car.class
+com\carmanagement\model\FuelStats.class
+com\carmanagement\service\CarService.class
+com\carmanagement\exception\GlobalExceptionHandler.class

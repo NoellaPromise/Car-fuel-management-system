@@ -1,0 +1,9 @@
+com\carmanagement\cli\command\FuelStatsCommand.class
+com\carmanagement\cli\CliApplication.class
+com\carmanagement\cli\model\Car.class
+com\carmanagement\cli\client\BackendClient.class
+com\carmanagement\cli\command\AddFuelCommand.class
+com\carmanagement\cli\model\FuelEntry.class
+com\carmanagement\cli\model\FuelStats.class
+com\carmanagement\cli\command\CreateCarCommand.class
+com\carmanagement\cli\util\ArgumentParser.class
