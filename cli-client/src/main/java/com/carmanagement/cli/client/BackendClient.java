@@ -93,9 +93,9 @@ public class BackendClient {
     }
     
     public FuelStats getFuelStats(long carId) throws IOException, InterruptedException {
-        // Build GET request to /api/cars/{id}/fuel/stats
+      // Build GET request to /servlet/fuel-stats?carId={id}
         HttpRequest request = HttpRequest.newBuilder()
-            .uri(URI.create(baseUrl + "/api/cars/" + carId + "/fuel/stats"))
+            .uri(URI.create(baseUrl + "/servlet/fuel-stats?carId=" + carId))
             .GET()
             .build();
         

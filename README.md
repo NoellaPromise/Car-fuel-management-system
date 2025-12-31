@@ -31,6 +31,7 @@ cd backend
 **Step 2:** Start the Spring Boot application:
 
 ```bash
+mvn install
 mvn spring-boot:run
 ```
 
@@ -166,7 +167,7 @@ The servlet endpoint demonstrates manual servlet implementation separate from RE
 **Test Servlet Endpoint:**
 
 ```bash
-curl http://localhost:8080/servlet/fuel-stats?carId=1
+curl "http://localhost:8080/servlet/fuel-stats?carId=1"
 ```
 
 **Expected Response:** JSON with fuel statistics (same format as REST endpoint)
